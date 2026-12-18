@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "version": "3",
+  "tag": "v3",
+  "publishedAt": "2026-12-06",
+  "releaseUrl": "https://github.com/luckbubby2014/luckbubby2014.github.io/releases/tag/v3",
+  "notes": "",
+  "assets": [
+    {
+      "platform": "darwin",
+      "arch": "arm64",
+      "name": "starfall-outpost-3.0-arm64.dmg",
+      "size": 114767516,
+      "sha256": "6b595a386bd18098ce0e2d24ab22958dfed5215ddd55ecfba460c31bd93e5f3d",
+      "url": "https://github.com/luckbubby2014/luckbubby2014.github.io/releases/download/v3/starfall-outpost-3.0-arm64.dmg",
+      "sha256Url": "https://github.com/luckbubby2014/luckbubby2014.github.io/releases/download/v3/starfall-outpost-3.0-arm64.dmg.sha256",
+      "sha256SiteUrl": "https://luckbubby2014.github.io/updates/starfall-outpost-3.0-arm64.dmg.sha256"
+    },
+    {
+      "platform": "win32",
+      "arch": "x64",
+      "name": "starfall-outpost-3.0-win-x64.zip",
+      "size": 141224643,
+      "sha256": "56a1fe1e540fa883380538138ebbc5f5a0e12c71bcedc83acb708a489ab1f853",
+      "url": "https://github.com/luckbubby2014/luckbubby2014.github.io/releases/download/v3/starfall-outpost-3.0-win-x64.zip",
+      "sha256Url": "https://github.com/luckbubby2014/luckbubby2014.github.io/releases/download/v3/starfall-outpost-3.0-win-x64.zip.sha256",
+      "sha256SiteUrl": "https://luckbubby2014.github.io/updates/starfall-outpost-3.0-win-x64.zip.sha256"
+    }
+  ]
+}
